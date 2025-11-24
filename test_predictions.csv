@@ -1,0 +1,16 @@
+Unnamed: 0,APPLICATION_NUMBER,Relationship_Metric,Gender,Acquisition_Mode,Age,Geographic_Cluster,Salary_Metric,Internet_Banking_Flag,Account_Balance_Ratio,Distinct_Active_Products,DEFAULT,prob,default_pred,bucket,Risk
+0,217152,1-2,M,Channel_1,46,C5,0,No,Insufficient Balance,1,1,0.5161665035834582,1,10,High Risk
+1,207214,1-2,F,Channel_1,27,C6,0,No,No Account,2 or 3,1,0.37735257339837786,1,10,High Risk
+2,211277,<1,M,Channel_2,42,C3,>3,No,<1%,0,0,0.05665883759657251,0,9,High Risk
+3,227097,1-2,M,Channel_2,35,C4,0,No,Insufficient Balance,2 or 3,1,0.13518277405619838,1,9,High Risk
+4,224636,1-2,M,Channel_4,40,C7,>3,No,<1%,1,0,0.0004652716498172913,0,3,Medium Risk
+5,206901,<1,M,Channel_3,40,C8,>3,No,Insufficient Balance,1,1,0.04229950704852243,0,8,High Risk
+6,238136,<1,M,Channel_4,70,C8,1-3,No,>20%,0,0,0.031045965252689052,0,8,High Risk
+7,237078,4-8,M,Channel_2,34,C7,>3,No,<1%,0,0,0.007752067899965854,0,6,Medium Risk
+8,201695,<1,M,Channel_1,22,C4,>3,No,No Account,2 or 3,1,0.518548957434623,1,10,High Risk
+9,226881,<1,M,Channel_3,33,C7,>3,No,<1%,0,0,0.03116399887126859,0,8,High Risk
+10,227731,<1,M,Channel_3,29,C1,1-3,No,Insufficient Balance,2 or 3,1,0.5775949128582002,1,10,High Risk
+11,231898,<1,M,Channel_4,28,C1,>3,No,<1%,2 or 3,1,0.04310056926439584,0,8,High Risk
+12,219988,4-8,M,Channel_3,25,C3,0,No,Insufficient Balance,0,1,0.5533082811312322,1,10,High Risk
+13,210543,4-8,M,Channel_4,37,C7,0,No,No Account,2 or 3,0,0.019530016733443706,0,7,Medium Risk
+14,245825,4-8,M,Channel_3,44,C7,>3,No,<1%,1,0,0.00045710949471398514,0,3,Medium Risk

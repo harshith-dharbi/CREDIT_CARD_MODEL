@@ -1,0 +1,10 @@
+colsample_bytree: 0.6044327889781689
+learning_rate: 0.03150803726018659
+max_depth: 3
+min_child_samples: 46
+min_child_weight: 5.431968622729874
+n_estimators: 417
+num_leaves: 46
+reg_alpha: 3.1477188657311235
+reg_lambda: 3.817070330871813
+subsample: 0.8588468282292174
